@@ -1,9 +1,9 @@
-Item,Merhcant Price,Category
-Grass Block,5,Block
-Stone Block,10,Block
-Wood,14,Block
-Wood Block,,Block
-Tree Sapling,,Plant
+Item,NPC Price,NPC,Category
+Grass Block,5,Block Dealer,Block
+Stone Block,10,Block Dealer,Block
+Wood,14,Merchant,Block
+Wood Block,30,Block Dealer,Block
+Tree Sapling,450,Seed Dealer,Plant
 Wood Chair,,Interactable Block
 Wood Door,,Interactable Block
 Wood Fence,,Block
@@ -12,3 +12,13 @@ Wood Slab,,Block
 Wood Stairs,,Block
 Wood Table,,Block
 Wood Trapdoor,,Interactable Block
+Wheat Seeds,150,Seed Dealer,Plant
+Carrot Seeds,300,Seed Dealer,Plant
+Tomato Seeds,600,Seed Dealer,Plant
+Onion Seeds,1200,Seed Dealer,Plant
+Berry Bush Seed,,,Plant
+Wheat,5,Merchant,Crop/Food
+Carrot,9,Merchant,Crop/Food
+Tomato,19,Merchant,Crop/Food
+Onion,30,Merchant,Crop/Food
+Berries,20,Merchant,Crop/Food
