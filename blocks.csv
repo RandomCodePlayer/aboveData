@@ -1,0 +1,14 @@
+Item,Merhcant Price,Category
+Grass Block,5,Block
+Stone Block,10,Block
+Wood,14,Block
+Wood Block,,Block
+Tree Sapling,,Plant
+Wood Chair,,Interactable Block
+Wood Door,,Interactable Block
+Wood Fence,,Block
+Wood Fence Gate,,Interactable Block
+Wood Slab,,Block
+Wood Stairs,,Block
+Wood Table,,Block
+Wood Trapdoor
