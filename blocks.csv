@@ -4,14 +4,11 @@ Stone Block,10,Block Dealer,Block
 Wood,14,Merchant,Block
 Wood Block,30,Block Dealer,Block
 Tree Sapling,450,Seed Dealer,Plant
-Wood Chair,,,Interactable Block
 Wood Door,,,Interactable Block
 Wood Fence,,,Block
 Wood Fence Gate,,,Interactable Block
 Wood Slab,,,Block
 Wood Stairs,,,Block
-Wood Table,,,Block
-Wood Trapdoor,,,Interactable Block
 Wheat Seeds,150,Seed Dealer,Plant
 Carrot Seeds,300,Seed Dealer,Plant
 Tomato Seeds,600,Seed Dealer,Plant
@@ -22,3 +19,84 @@ Carrot,9,Merchant,Crop/Food
 Tomato,19,Merchant,Crop/Food
 Onion,30,Merchant,Crop/Food
 Berries,20,Merchant,Crop/Food
+Wheat Harvester,3000,Machinist,Industrial
+Carrot Harvester,10000,Machinist,Industrial
+Tomato Harvester,20000,Machinist,Industrial
+Onion Harvester,40000,Machinist,Industrial
+Stone Drill I,15000,Machinist,Industrial
+Stone Drill II,,,Industrial
+Stone Drill III,,,Industrial
+Coal Drill I,18000,Machinist,Industrial
+Coal Drill II,,,Industrial
+Coal Drill III,,,Industrial
+Clay Drill I,22000,Machinist,Industrial
+Clay Drill II,,,Industrial
+Clay Drill III,,,Industrial
+Sand Drill I,22000,Machinist,Industrial
+Sand Drill II,,,Industrial
+Sand Drill III,,,Industrial
+Lumber Mill I,30000,Machinist,Industrial
+Lumber Mill II,,,Industrial
+Lumber Mill III,,,Industrial
+Iron Drill I,45000,Machinist,Industrial
+Iron Drill II,,,Industrial
+Iron Drill III,,,Industrial
+Iron Ore,6,Merchant,Item
+Coal,6,Merchant,Item
+Stone,3,Merchant,Item
+Wild Grass,1,Merchant,Item
+Iron Ingot,12,Merchant,Item
+Sand,4,Merchant,Item
+Clay,4,Merchant,Item
+Glass,,,Item
+Glass Block,,,Block
+Glass Pane,,,Block
+Sand Block,,,Block
+Coal Block,,,Block
+Iron Block,,,Block
+Clay Block,,,Block
+Stone Brick,,,Block
+Brick Block,,,Block
+Plow,,,Tool
+Wood Sword,,,Tool
+Stone Sword,,,Tool
+Iron Sword,,,Tool
+Wood Pickaxe,,,Tool
+Stone Pickaxe,,,Tool
+Iron Pickaxe,,,Tool
+Wood Axe,,,Tool
+Stone Axe,,,Tool
+Iron Axe,,,Tool
+Green Slime Gel,4,Merchant,Item
+Blue Slime Gel,15,Merchant,Item
+Pink Slime Gel,25,Merchant,Item
+Orange Slime Gel,50,Merchant,Item
+Purple Slime Gel,1500,Merchant,Item
+Electric Blue Shiny,,,Shiny
+Fiery Blue Shiny,,,Shiny
+Frozen Blue Shiny,,,Shiny
+Midnight Blue Shiny,,,Shiny
+Ocean Blue Shiny,,,Shiny
+Storm Blue Shiny,,,Shiny
+Ember Red Shiny,,,Shiny
+Cinder Red Shiny,,,Shiny
+Blaze Red Shiny,,,Shiny
+Magma Red Shiny,,,Shiny
+Inferno Red Shiny,,,Shiny
+Phoenix Red Shiny,,,Shiny
+Dawn Yellow Shiny,,,Shiny
+Solar Yellow Shiny,,,Shiny
+Radiant Yellow Shiny,,,Shiny
+Sunburst Yellow Shiny,,,Shiny
+Zenith Yellow Shiny,,,Shiny
+Corona Yellow Shiny Shiny,,,Shiny
+Twilight Purple Shiny,,,Shiny
+Amethyst Purple Shiny,,,Shiny
+Nightshade Purple Shiny,,,Shiny
+Phantom Purple Shiny,,,Shiny
+Eclipse Purple Shiny,,,Shiny
+Void Purple Shiny,,,Shiny
+Blue Glowlight,,,Armour/Accessory
+Crimson Glowlight,,,Armour/Accessory
+Sun Glowlight,,,Armour/Accessory
+Shade Glowlight,,,Armour/Accessory
