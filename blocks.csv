@@ -1,127 +1,127 @@
 Item,NPC Price,NPC,Category,Date
-Grass Block,5,Block Dealer,Block,10/07/2026
-Stone Block,10,Block Dealer,Block,10/07/2026
-Wood,14,Merchant,Block,10/07/2026
-Wood Block,30,Block Dealer,Block,10/07/2026
-Tree Sapling,450,Seed Dealer,Plant,10/07/2026
-Wood Door,,,Interactable Block,10/07/2026
-Wood Fence,,,Block,10/07/2026
-Wood Fence Gate,,,Interactable Block,10/07/2026
-Wood Slab,,,Block,10/07/2026
-Wood Stairs,,,Block,10/07/2026
-Wood Chair,,,Block,10/07/2026
-Wood Table,,,Block,10/07/2026
-Wood Trapdoor,,,Block,10/07/2026
-Wheat Seeds,150,Seed Dealer,Plant,10/07/2026
-Carrot Seeds,300,Seed Dealer,Plant,10/07/2026
-Tomato Seeds,600,Seed Dealer,Plant,10/07/2026
-Onion Seeds,1200,Seed Dealer,Plant,10/07/2026
-Berry Bush Seed,,,Plant,10/07/2026
-Wheat,5,Merchant,Crop/Food,10/07/2026
-Carrot,9,Merchant,Crop/Food,10/07/2026
-Tomato,19,Merchant,Crop/Food,10/07/2026
-Onion,30,Merchant,Crop/Food,10/07/2026
-Berries,20,Merchant,Crop/Food,10/07/2026
-Wheat Harvester,3000,Machinist,Industrial,10/07/2026
-Carrot Harvester,10000,Machinist,Industrial,10/07/2026
-Tomato Harvester,20000,Machinist,Industrial,10/07/2026
-Onion Harvester,40000,Machinist,Industrial,10/07/2026
-Stone Drill I,15000,Machinist,Industrial,10/07/2026
-Stone Drill II,,,Industrial,10/07/2026
-Stone Drill III,,,Industrial,10/07/2026
-Coal Drill I,18000,Machinist,Industrial,10/07/2026
-Coal Drill II,,,Industrial,10/07/2026
-Coal Drill III,,,Industrial,10/07/2026
-Clay Drill I,22000,Machinist,Industrial,10/07/2026
-Clay Drill II,,,Industrial,10/07/2026
-Clay Drill III,,,Industrial,10/07/2026
-Sand Drill I,22000,Machinist,Industrial,10/07/2026
-Sand Drill II,,,Industrial,10/07/2026
-Sand Drill III,,,Industrial,10/07/2026
-Lumber Mill I,30000,Machinist,Industrial,10/07/2026
-Lumber Mill II,,,Industrial,10/07/2026
-Lumber Mill III,,,Industrial,10/07/2026
-Iron Drill I,45000,Machinist,Industrial,10/07/2026
-Iron Drill II,,,Industrial,10/07/2026
-Iron Drill III,,,Industrial,10/07/2026
-Iron Ore,6,Merchant,Item,10/07/2026
-Coal,6,Merchant,Item,10/07/2026
-Stone,3,Merchant,Item,10/07/2026
-Wild Grass,1,Merchant,Item,10/07/2026
-Iron Ingot,12,Merchant,Item,10/07/2026
-Sand,4,Merchant,Item,10/07/2026
-Clay,4,Merchant,Item,10/07/2026
-Glass,,,Item,10/07/2026
-Glass Block,,,Block,10/07/2026
-Glass Pane,,,Block,10/07/2026
-Sand Block,,,Block,10/07/2026
-Coal Block,,,Block,10/07/2026
-Iron Block,,,Block,10/07/2026
-Clay Block,,,Block,10/07/2026
-Stone Brick,,,Block,10/07/2026
-Brick Block,,,Block,10/07/2026
-Plow,,,Tool,10/07/2026
-Wood Sword,,,Tool,10/07/2026
-Stone Sword,,,Tool,10/07/2026
-Iron Sword,,,Tool,10/07/2026
-Wood Pickaxe,,,Tool,10/07/2026
-Stone Pickaxe,,,Tool,10/07/2026
-Iron Pickaxe,,,Tool,10/07/2026
-Wood Axe,,,Tool,10/07/2026
-Stone Axe,,,Tool,10/07/2026
-Iron Axe,,,Tool,10/07/2026
-Green Slime Gel,4,Merchant,Item,10/07/2026
-Blue Slime Gel,15,Merchant,Item,10/07/2026
-Pink Slime Gel,25,Merchant,Item,10/07/2026
-Orange Slime Gel,50,Merchant,Item,10/07/2026
-Purple Slime Gel,1500,Merchant,Item,10/07/2026
-Electric Blue Shiny,,,Shiny,10/07/2026
-Fiery Blue Shiny,,,Shiny,10/07/2026
-Frozen Blue Shiny,,,Shiny,10/07/2026
-Midnight Blue Shiny,,,Shiny,10/07/2026
-Ocean Blue Shiny,,,Shiny,10/07/2026
-Storm Blue Shiny,,,Shiny,10/07/2026
-Ember Red Shiny,,,Shiny,10/07/2026
-Cinder Red Shiny,,,Shiny,10/07/2026
-Blaze Red Shiny,,,Shiny,10/07/2026
-Magma Red Shiny,,,Shiny,10/07/2026
-Inferno Red Shiny,,,Shiny,10/07/2026
-Phoenix Red Shiny,,,Shiny,10/07/2026
-Dawn Yellow Shiny,,,Shiny,10/07/2026
-Solar Yellow Shiny,,,Shiny,10/07/2026
-Radiant Yellow Shiny,,,Shiny,10/07/2026
-Sunburst Yellow Shiny,,,Shiny,10/07/2026
-Zenith Yellow Shiny,,,Shiny,10/07/2026
-Corona Yellow Shiny,,,Shiny,10/07/2026
+Grass Block,5,Block Dealer,Block,07/10/2026
+Stone Block,10,Block Dealer,Block,07/10/2026
+Wood,14,Merchant,Block,07/10/2026
+Wood Block,30,Block Dealer,Block,07/10/2026
+Tree Sapling,450,Seed Dealer,Plant,07/10/2026
+Wood Door,,,Interactable Block,07/10/2026
+Wood Fence,,,Block,07/10/2026
+Wood Fence Gate,,,Interactable Block,07/10/2026
+Wood Slab,,,Block,07/10/2026
+Wood Stairs,,,Block,07/10/2026
+Wood Chair,,,Block,07/10/2026
+Wood Table,,,Block,07/10/2026
+Wood Trapdoor,,,Block,07/10/2026
+Wheat Seeds,150,Seed Dealer,Plant,07/10/2026
+Carrot Seeds,300,Seed Dealer,Plant,07/10/2026
+Tomato Seeds,600,Seed Dealer,Plant,07/10/2026
+Onion Seeds,1200,Seed Dealer,Plant,07/10/2026
+Berry Bush Seed,,,Plant,07/10/2026
+Wheat,5,Merchant,Crop/Food,07/10/2026
+Carrot,9,Merchant,Crop/Food,07/10/2026
+Tomato,19,Merchant,Crop/Food,07/10/2026
+Onion,30,Merchant,Crop/Food,07/10/2026
+Berries,20,Merchant,Crop/Food,07/10/2026
+Wheat Harvester,3000,Machinist,Industrial,07/10/2026
+Carrot Harvester,10000,Machinist,Industrial,07/10/2026
+Tomato Harvester,20000,Machinist,Industrial,07/10/2026
+Onion Harvester,40000,Machinist,Industrial,07/10/2026
+Stone Drill I,15000,Machinist,Industrial,07/10/2026
+Stone Drill II,,,Industrial,07/10/2026
+Stone Drill III,,,Industrial,07/10/2026
+Coal Drill I,18000,Machinist,Industrial,07/10/2026
+Coal Drill II,,,Industrial,07/10/2026
+Coal Drill III,,,Industrial,07/10/2026
+Clay Drill I,22000,Machinist,Industrial,07/10/2026
+Clay Drill II,,,Industrial,07/10/2026
+Clay Drill III,,,Industrial,07/10/2026
+Sand Drill I,22000,Machinist,Industrial,07/10/2026
+Sand Drill II,,,Industrial,07/10/2026
+Sand Drill III,,,Industrial,07/10/2026
+Lumber Mill I,30000,Machinist,Industrial,07/10/2026
+Lumber Mill II,,,Industrial,07/10/2026
+Lumber Mill III,,,Industrial,07/10/2026
+Iron Drill I,45000,Machinist,Industrial,07/10/2026
+Iron Drill II,,,Industrial,07/10/2026
+Iron Drill III,,,Industrial,07/10/2026
+Iron Ore,6,Merchant,Item,07/10/2026
+Coal,6,Merchant,Item,07/10/2026
+Stone,3,Merchant,Item,07/10/2026
+Wild Grass,1,Merchant,Item,07/10/2026
+Iron Ingot,12,Merchant,Item,07/10/2026
+Sand,4,Merchant,Item,07/10/2026
+Clay,4,Merchant,Item,07/10/2026
+Glass,,,Item,07/10/2026
+Glass Block,,,Block,07/10/2026
+Glass Pane,,,Block,07/10/2026
+Sand Block,,,Block,07/10/2026
+Coal Block,,,Block,07/10/2026
+Iron Block,,,Block,07/10/2026
+Clay Block,,,Block,07/10/2026
+Stone Brick,,,Block,07/10/2026
+Brick Block,,,Block,07/10/2026
+Plow,,,Tool,07/10/2026
+Wood Sword,,,Tool,07/10/2026
+Stone Sword,,,Tool,07/10/2026
+Iron Sword,,,Tool,07/10/2026
+Wood Pickaxe,,,Tool,07/10/2026
+Stone Pickaxe,,,Tool,07/10/2026
+Iron Pickaxe,,,Tool,07/10/2026
+Wood Axe,,,Tool,07/10/2026
+Stone Axe,,,Tool,07/10/2026
+Iron Axe,,,Tool,07/10/2026
+Green Slime Gel,4,Merchant,Item,07/10/2026
+Blue Slime Gel,15,Merchant,Item,07/10/2026
+Pink Slime Gel,25,Merchant,Item,07/10/2026
+Orange Slime Gel,50,Merchant,Item,07/10/2026
+Purple Slime Gel,1500,Merchant,Item,07/10/2026
+Electric Blue Shiny,,,Shiny,07/10/2026
+Fiery Blue Shiny,,,Shiny,07/10/2026
+Frozen Blue Shiny,,,Shiny,07/10/2026
+Midnight Blue Shiny,,,Shiny,07/10/2026
+Ocean Blue Shiny,,,Shiny,07/10/2026
+Storm Blue Shiny,,,Shiny,07/10/2026
+Ember Red Shiny,,,Shiny,07/10/2026
+Cinder Red Shiny,,,Shiny,07/10/2026
+Blaze Red Shiny,,,Shiny,07/10/2026
+Magma Red Shiny,,,Shiny,07/10/2026
+Inferno Red Shiny,,,Shiny,07/10/2026
+Phoenix Red Shiny,,,Shiny,07/10/2026
+Dawn Yellow Shiny,,,Shiny,07/10/2026
+Solar Yellow Shiny,,,Shiny,07/10/2026
+Radiant Yellow Shiny,,,Shiny,07/10/2026
+Sunburst Yellow Shiny,,,Shiny,07/10/2026
+Zenith Yellow Shiny,,,Shiny,07/10/2026
+Corona Yellow Shiny,,,Shiny,07/10/2026
 Twilight Purple Shiny,,,Shiny,28/11/2026
 Amethyst Purple Shiny,,,Shiny,28/11/2026
 Nightshade Purple Shiny,,,Shiny,28/11/2026
 Phantom Purple Shiny,,,Shiny,28/11/2026
 Eclipse Purple Shiny,,,Shiny,28/11/2026
 Void Purple Shiny,,,Shiny,28/11/2026
-Blue Glowlight,,,Armour/Accessory,10/07/2026
-Crimson Glowlight,,,Armour/Accessory,10/07/2026
-Sun Glowlight,,,Armour/Accessory,10/07/2026
+Blue Glowlight,,,Armour/Accessory,07/10/2026
+Crimson Glowlight,,,Armour/Accessory,07/10/2026
+Sun Glowlight,,,Armour/Accessory,07/10/2026
 Shade Glowlight,,,Armour/Accessory,28/11/2026
-Tester Glowstick,,,Armour/Accessory
-Morten Cape,,,Armour/Accessory
-Morten Mask,,,Armour/Accessory
-Morten Chestplate,,,Armour/Accessory
-Morten Boots,,,Armour/Accessory
-Goldbone Sword,,,Tool
-Goldbone Pickaxe,,,Tool
-Goldbone Axe,,,Tool
-Sylvan Bow,,,Tool
-Soulfire Bow,,,Tool
-Soul Scepter,,,Tool
-Basic Bow,,,Tool
-Gold Ore,18,Merchant,Item
-Gold Ingot,40,Merchant,Item
-Bone,5,Merchant,Item
-Arcane Coal,720,Merchant,Item
-Arcane Bone,600,Merchant,Item
-Arcane Iron,1440,Merchant,Item
-Arcane Gold,4800,Merchant,Item
-Morten Plush,,,Decoration
-Pine Tree Sapling,,,Plant
-Pine Wood,20,,,Plant
+Tester Glowstick,,,Armour/Accessory,13/10/2026
+Morten Cape,,,Armour/Accessory,14/11/2026
+Morten Mask,,,Armour/Accessory,14/11/2026
+Morten Chestplate,,,Armour/Accessory,14/11/2026
+Morten Boots,,,Armour/Accessory,14/11/2026
+Goldbone Sword,,,Tool,07/11/2026
+Goldbone Pickaxe,,,Tool,07/11/2026
+Goldbone Axe,,,Tool,07/11/2026
+Sylvan Bow,,,Tool,07/11/2026
+Soulfire Bow,,,Tool,07/11/2026
+Soul Scepter,,,Tool,07/11/2026
+Basic Bow,,,Tool,07/11/2026
+Gold Ore,18,Merchant,Item,07/11/2026
+Gold Ingot,40,Merchant,Item,07/11/2026
+Bone,5,Merchant,Item,07/11/2026
+Arcane Coal,720,Merchant,Item,14/11/2026
+Arcane Bone,600,Merchant,Item,14/11/2026
+Arcane Iron,1440,Merchant,Item,14/11/2026
+Arcane Gold,4800,Merchant,Item,14/11/2026
+Morten Plush,,,Decoration,07/11/2026
+Pine Tree Sapling,,,Plant,07/11/2026
+Pine Wood,20,,,Plant,07/11/2026
